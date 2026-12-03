@@ -28,3 +28,45 @@
 @media(max-width:760px){
   .lang-toggle{padding:8px 12px}
 }
+
+
+/* Consistent bilingual layout */
+.lang-toggle{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--green);background:#fff;color:var(--navy);border-radius:24px;padding:9px 14px;font:700 13px/1.2 Arial,sans-serif;cursor:pointer;white-space:nowrap}
+.lang-toggle:hover{background:var(--green);color:#fff}
+.brand{margin-inline-end:auto;margin-inline-start:0}
+[dir="ltr"] body{direction:ltr;text-align:left}
+[dir="ltr"] .head{direction:ltr}
+[dir="ltr"] .brand{margin-right:auto;margin-left:0}
+[dir="ltr"] .navrow{direction:ltr;flex-direction:row}
+[dir="ltr"] .navitem>a,[dir="ltr"] .navitem>button{text-align:left}
+[dir="ltr"] .hero-copy,[dir="ltr"] .sectionhead,[dir="ltr"] .card-body,[dir="ltr"] .footer{text-align:left}
+[dir="ltr"] .split{direction:ltr}
+[dir="ltr"] .footgrid{direction:ltr}
+[dir="ltr"] .dropdown{left:0;right:auto;text-align:left}
+[dir="ltr"] .form-note{border-left:4px solid var(--gold);border-right:0}
+[dir="rtl"] body{direction:rtl;text-align:right;font-family:Tahoma,Arial,sans-serif}
+[dir="rtl"] .topbar .wrap,[dir="rtl"] .head,[dir="rtl"] .navrow,[dir="rtl"] .head-actions{direction:rtl}
+[dir="rtl"] .head{flex-direction:row-reverse}
+[dir="rtl"] .brand{margin-left:auto;margin-right:0;flex-direction:row}
+[dir="rtl"] .navrow{flex-direction:row-reverse}
+[dir="rtl"] .navitem>a,[dir="rtl"] .navitem>button{text-align:right}
+[dir="rtl"] .navitem.hasdrop>button:after{padding-left:0;padding-right:7px}
+[dir="rtl"] .dropdown{left:auto;right:0;text-align:right}
+[dir="rtl"] .hero-copy,[dir="rtl"] .sectionhead,[dir="rtl"] .card-body,[dir="rtl"] .footer{text-align:right}
+[dir="rtl"] .hero-actions{flex-direction:row-reverse;justify-content:flex-start}
+[dir="rtl"] .split,[dir="rtl"] .footgrid{direction:rtl}
+[dir="rtl"] .stat{border-right:0;border-left:1px solid var(--line)}
+[dir="rtl"] .stat:last-child{border-left:0}
+[dir="rtl"] .form-note{border-left:0;border-right:4px solid var(--gold)}
+[dir="rtl"] .copyright{text-align:right}
+[dir="rtl"] .copyright span[style*="float:right"]{float:left!important}
+[dir="rtl"] .social-links{direction:rtl}
+[dir="rtl"] .filters{direction:rtl}
+[dir="rtl"] .filters select,[dir="rtl"] .filters input{text-align:right}
+@media(max-width:760px){
+ [dir="rtl"] .navrow{direction:rtl}
+ [dir="rtl"] .navitem>a,[dir="rtl"] .navitem>button{text-align:right}
+ [dir="rtl"] .navitem.hasdrop>button:after{float:left}
+ [dir="rtl"] .dropdown{padding:0 22px 8px 10px}
+ .head-actions{gap:8px}
+}
