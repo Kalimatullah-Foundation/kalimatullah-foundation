@@ -70,3 +70,48 @@
  [dir="rtl"] .dropdown{padding:0 22px 8px 10px}
  .head-actions{gap:8px}
 }
+
+
+/* Header and navigation refinement: bilingual desktop + mobile */
+.head{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{margin:0 auto 0 0;flex:0 1 auto}
+.head-actions{display:flex;align-items:center;gap:10px;margin-left:auto}
+.menu-toggle{display:inline-flex;align-items:center;justify-content:center;min-width:42px;min-height:42px;cursor:pointer;line-height:1}
+nav.nav-collapsed{display:none}
+nav .navrow{display:flex;flex-direction:row;justify-content:center;flex-wrap:wrap}
+[dir="ltr"] .head{direction:ltr;flex-direction:row}
+[dir="ltr"] .brand{order:0;margin:0 auto 0 0;flex-direction:row;text-align:left}
+[dir="ltr"] .head-actions{order:1;margin:0 0 0 auto;flex-direction:row}
+[dir="ltr"] .navrow{direction:ltr;flex-direction:row}
+[dir="ltr"] .navitem>a,[dir="ltr"] .navitem>button{text-align:left}
+[dir="rtl"] body{direction:rtl;text-align:right;font-family:"Noto Naskh Arabic","Noto Sans Arabic",Tahoma,Arial,sans-serif}
+[dir="rtl"] .head{direction:rtl;flex-direction:row}
+[dir="rtl"] .brand{order:1;margin:0 0 0 auto;flex-direction:row;text-align:right}
+[dir="rtl"] .head-actions{order:0;margin:0 auto 0 0;flex-direction:row}
+[dir="rtl"] .navrow{direction:rtl;flex-direction:row-reverse}
+[dir="rtl"] .navitem>a,[dir="rtl"] .navitem>button{text-align:right}
+[dir="rtl"] .dropdown{left:auto;right:0;text-align:right}
+[dir="rtl"] .navitem.hasdrop>button:after{padding-left:0;padding-right:7px}
+[dir="rtl"] .hero-copy,[dir="rtl"] .sectionhead,[dir="rtl"] .card-body,[dir="rtl"] .footer{text-align:right}
+[dir="rtl"] .hero-actions{direction:rtl;flex-direction:row}
+[dir="rtl"] .footgrid,[dir="rtl"] .split{direction:rtl}
+[dir="rtl"] .social-links{direction:rtl}
+[dir="rtl"] .copyright{text-align:right}
+@media(min-width:761px){
+ .menu-toggle{display:inline-flex}
+ nav.nav-collapsed{display:none}
+}
+@media(max-width:760px){
+ .head{flex-wrap:wrap}
+ .brand{margin-inline-end:auto}
+ .head-actions{margin-inline-start:auto}
+ .menu-toggle{display:inline-flex}
+ nav{display:none}
+ nav.show{display:block}
+ nav .navrow{display:block}
+ .navitem>a,.navitem>button{width:100%;text-align:left;padding:12px 17px;border-bottom:1px solid var(--line);font-size:14px}
+ [dir="rtl"] .navitem>a,[dir="rtl"] .navitem>button{text-align:right}
+ [dir="rtl"] .navitem.hasdrop>button:after{float:left}
+ .dropdown{position:static;box-shadow:none;border:0;border-radius:0;padding:0 10px 8px 22px}
+ [dir="rtl"] .dropdown{padding:0 22px 8px 10px}
+}
