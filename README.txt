@@ -1,46 +1,11 @@
-KALIMATULLAH FOUNDATION WEBSITE — VERSION 2
+KALIMATULLAH FOUNDATION WEBSITE — REPLACEMENT PACKAGE
 
-This is a static multi-page website designed for GitHub Pages.
+This package is a static, bilingual English/Arabic website for GitHub Pages.
 
-PAGES
-- index.html (Home)
-- about.html, impact.html, projects.html, news.html, reports.html, gallery.html
-- get-involved.html, ways-to-give.html, contact.html
-- programmes/ (seven individual programme pages)
-- projects/ (individual project detail pages)
+Deployment: upload the contents of this folder to the repository root on the main branch. Keep the folder names and letter case exactly as supplied. The site uses the GitHub Pages base path /kalimatullah-foundation/.
 
-ASSETS
-- assets/css/site.css — site styling
-- assets/js/site.js — mobile navigation, dropdowns, filters and count-up figures
-- assets/images/ghana-community.png — illustrative AI-generated community image
+Official English and Arabic logos are included in assets/images/logo-en.png and assets/images/logo-ar.png.
 
-IMPORTANT
-1. The community image is illustrative, not a photograph of an actual Foundation event or beneficiary. Replace it with approved Foundation photographs when available.
-2. Contact details are placeholders pending the official email addresses and WhatsApp link.
-3. Donation account/payment details are intentionally not invented.
-4. Project budgets, donation targets and timelines are not displayed unless verified.
-5. The site uses the GitHub Pages base path /kalimatullah-foundation/. Keep the repository name unchanged or update the paths if the repository name changes.
+Before public launch, the Foundation should supply and approve: (1) original registration certificate and NPO licence scans for the document links; (2) signed endorsement letters for publication; (3) official partner logos and verified partner URLs; (4) approved leadership names, biographies and governance structure; (5) genuine testimonials and success-story permissions; (6) approved project photos and video links. The website deliberately does not invent these materials.
 
-TO UPDATE TEXT OR IMAGES
-- Text is in the relevant .html file.
-- Replace assets/images/ghana-community.png with an approved replacement image using the same filename, or update image paths in the HTML files.
-- After uploading changes to the repository and committing them, GitHub Pages republishes the site.
-
-This is a static site: it does not yet include a visual admin dashboard, database or online payment processing.
-
-
-OFFICIAL CONTACT DETAILS (confirmed by the Foundation)
-Email: kalimatuallah@gmail.com
-Email: Kalimatullahfoundationgh@gmail.com
-Call: +233246423363
-WhatsApp: +233240519774
-WhatsApp contact link: https://wa.me/message/H4THTVX3SAD5D1
-
-OFFICIAL SOCIAL CHANNELS
-Linktree: https://linktr.ee/kalimatullahfoundation
-Telegram: https://t.me/kalimatullah_charity
-Instagram: https://www.instagram.com/kalimatullah_foundation_gh
-Facebook: https://www.facebook.com/kalimatullah66
-YouTube: https://www.youtube.com/@kalimatullahtv
-TikTok: https://www.tiktok.com/@kalimatullah_foundation
-Twitter/X: link not supplied; intentionally omitted until confirmed.
+Payment instructions remain contact-based until verified payment channels are configured.
