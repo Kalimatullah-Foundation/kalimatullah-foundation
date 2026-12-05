@@ -161,6 +161,207 @@
   Object.assign(translations, {"Healthcare & Community Well-being": "الرعاية الصحية ورفاه المجتمع", "Education & Educational Empowerment": "التعليم والتمكين التعليمي", "Healthcare & Community Well-being | Kalimatullah Foundation": "الرعاية الصحية ورفاه المجتمع | مؤسسة كلمة الله", "Education & Educational Empowerment | Kalimatullah Foundation": "التعليم والتمكين التعليمي | مؤسسة كلمة الله", "/ News": "/ الأخبار"} );
   Object.assign(translations, {"education": "التعليم والتمكين التعليمي", "collaboration": "التعاون", "viewAllPartners": "عرض جميع الشركاء ←", "Our Partners": "شركاؤنا", "We value collaboration with organisations committed to practical, community-centred development.": "نقدر التعاون مع المؤسسات الملتزمة بالتنمية العملية المرتكزة على المجتمع.", "Tamale, Ghana": "تامالي، غانا"} );
   Object.assign(translations, {"Da’wah & Religious Guidance": "الدعوة والإرشاد الديني", "Islamic education, Qur’an learning and religious guidance that nurture knowledge, moral development and service.": "التعليم الإسلامي وتعلم القرآن والإرشاد الديني بما يعزز المعرفة والتنمية الأخلاقية والخدمة.", "Supporting Qur’an teachers, muballighin and accessible religious learning within communities.": "دعم معلمي القرآن والمبلغين وإتاحة التعلم الديني داخل المجتمعات.", "The Foundation supports Qur’an education, religious teachers and community guidance, with an emphasis on knowledge, good character and service.": "تدعم المؤسسة تعليم القرآن والمعلمين الدينيين والإرشاد المجتمعي، مع التركيز على المعرفة وحسن الخلق والخدمة.", "Education & Educational Empowerment": "التعليم والتمكين التعليمي", "Expanding access to quality education through school improvement, learning materials, scholarships and skills development.": "توسيع فرص الوصول إلى التعليم الجيد من خلال تحسين المدارس والمواد التعليمية والمنح الدراسية وتنمية المهارات.", "Supporting learners, schools and families through better learning environments and educational opportunities.": "دعم المتعلمين والمدارس والأسر من خلال تحسين بيئات التعلم والفرص التعليمية.", "The Foundation supports school renovation, classroom resources, scholarships and practical learning opportunities that help learners progress.": "تدعم المؤسسة ترميم المدارس وتوفير موارد الفصول والمنح الدراسية وفرص التعلم العملي التي تساعد المتعلمين على التقدم.", "Healthcare & Community Well-being": "الرعاية الصحية ورفاه المجتمع", "Promoting healthier communities through health education, awareness, prevention and practical support to improve access to care.": "تعزيز صحة المجتمعات من خلال التثقيف الصحي والتوعية والوقاية والدعم العملي لتحسين الوصول إلى الرعاية.", "Encouraging informed choices, preventive awareness and stronger community well-being.": "تشجيع الخيارات الواعية والوعي الوقائي وتعزيز رفاه المجتمع.", "The Foundation supports community health education and awareness initiatives that help people make informed decisions and seek appropriate care.": "تدعم المؤسسة مبادرات التثقيف الصحي والتوعية المجتمعية التي تساعد الناس على اتخاذ قرارات واعية وطلب الرعاية المناسبة.", "Supporting orphans, widows, single parents and vulnerable households with compassion, dignity and practical assistance.": "دعم الأيتام والأرامل والوالدين المنفردين والأسر الهشة بالرحمة والكرامة والمساعدة العملية.", "Providing responsive support to children and families experiencing hardship.": "تقديم الدعم المستجيب للأطفال والأسر التي تواجه ظروفاً صعبة.", "The Foundation works to address practical needs while respecting the dignity, circumstances and priorities of each household.": "تعمل المؤسسة على تلبية الاحتياجات العملية مع احترام كرامة كل أسرة وظروفها وأولوياتها.", "Strengthening self-reliance through skills development, women’s empowerment, agriculture and sustainable livelihood opportunities.": "تعزيز الاعتماد على الذات من خلال تنمية المهارات وتمكين المرأة والزراعة وفرص كسب العيش المستدامة.", "Building resilience through community-centred development and productive opportunities.": "بناء القدرة على الصمود من خلال التنمية المرتكزة على المجتمع والفرص الإنتاجية.", "The Foundation’s livelihood work includes practical skills, support for women and agricultural development through initiatives such as Fadak Farm Centre.": "يشمل عمل المؤسسة في مجال سبل العيش المهارات العملية ودعم المرأة والتنمية الزراعية من خلال مبادرات مثل مركز مزرعة فدك.", "Responding to urgent and seasonal needs through food assistance, Iftar, Udhiya and humanitarian support.": "الاستجابة للاحتياجات العاجلة والموسمية من خلال المساعدات الغذائية والإفطار والأضاحي والدعم الإنساني.", "Providing timely assistance to households facing hardship and periods of heightened need.": "تقديم المساعدة في الوقت المناسب للأسر التي تواجه صعوبات وفترات تزداد فيها الاحتياجات.", "The Foundation’s seasonal assistance includes food baskets, Ramadan Iftar and Udhiya support, alongside responses to identified humanitarian needs.": "تشمل المساعدات الموسمية للمؤسسة السلال الغذائية ودعم إفطار رمضان والأضاحي، إلى جانب الاستجابة للاحتياجات الإنسانية المحددة.", "Developing essential community infrastructure, clean-water facilities and dignified spaces that provide lasting public benefit.": "تطوير البنية التحتية الأساسية للمجتمعات ومرافق المياه النظيفة والمساحات الكريمة التي تحقق منفعة عامة مستدامة.", "The Foundation supports community infrastructure such as water facilities, educational improvements and dignified accommodation initiatives.": "تدعم المؤسسة البنية التحتية المجتمعية مثل مرافق المياه وتحسينات التعليم ومبادرات السكن الكريم."} );
+
+  Object.assign(translations, {
+    newsActivities: 'الأخبار والأنشطة', gallery: 'معرض الصور والفيديو',
+    volunteer: 'التطوع', partnerWithUs: 'كن شريكاً معنا',
+    supportOurWork: 'ادعم أعمالنا', supportAProject: 'ادعم مشروعاً',
+    getInvolved: 'ساهم معنا', waysGive: 'طرق التبرع',
+    'Latest News': 'آخر الأخبار', 'Foundation Activities': 'أنشطة المؤسسة',
+    'Success Stories': 'قصص النجاح', 'Events & Announcements': 'الفعاليات والإعلانات',
+    'Voices from Our Community': 'أصوات من مجتمعنا',
+    'Breast Cancer Awareness Month Activity': 'نشاط التوعية بسرطان الثدي',
+    'Foundation General Meeting': 'الاجتماع العام للمؤسسة',
+    'Our Partners & Endorsements': 'شركاؤنا والتأييدات',
+    'Institutional Endorsements': 'التأييدات المؤسسية',
+    'Community & Stakeholder Endorsements': 'تأييدات المجتمع وأصحاب المصلحة'
+  });
+  Object.assign(translations, {
+    'News & Activities': 'الأخبار والأنشطة',
+    'Updates, activities, success stories, events and publications from the Foundation’s work with communities.': 'تحديثات وأنشطة وقصص نجاح وفعاليات ومنشورات توثق عمل المؤسسة مع المجتمعات.',
+    'Latest News': 'آخر الأخبار', 'Foundation Activities': 'أنشطة المؤسسة',
+    'Events & Announcements': 'الفعاليات والإعلانات', 'Voices from Our Community': 'أصوات من مجتمعنا',
+    'Activities & Community Highlights': 'الأنشطة وأبرز الإنجازات المجتمعية',
+    'A record of selected activities across the Foundation’s programme areas.': 'عرض لسجل مختار من الأنشطة عبر مجالات برامج المؤسسة.',
+    'Breast Cancer Awareness at Itiriya Islamic School': 'التوعية بسرطان الثدي في مدرسة العترة الإسلامية',
+    'Breast Cancer Awareness Month Activity': 'نشاط شهر التوعية بسرطان الثدي',
+    'The Foundation organised an awareness activity with girls at Itiriya Islamic School, Kalpohini, to encourage breast-health awareness and informed discussion.': 'نظمت المؤسسة نشاطاً توعوياً مع طالبات مدرسة العترة الإسلامية في كالبوهيني لتعزيز الوعي بصحة الثدي وتشجيع النقاش المستنير.',
+    'Education and Student Support': 'التعليم ودعم الطلاب',
+    'Stories of learners whose educational journeys have been supported through the Foundation’s Student Support Programme.': 'قصص متعلمين دعمت المؤسسة مسيرتهم التعليمية من خلال برنامج دعم الطلاب.',
+    'Through the Foundation’s Student Support Programme, Fatima received educational support that helped her continue her studies and complete her education.': 'تلقت فاطمة دعماً تعليمياً من خلال برنامج دعم الطلاب التابع للمؤسسة، مما ساعدها على مواصلة دراستها وإكمال تعليمها.',
+    'After completing university, Hanan had outstanding fees to settle. The Foundation supported him by paying the outstanding university fees.': 'بعد إكمال دراسته الجامعية، بقيت على حنان رسوم مستحقة. وقد دعمته المؤسسة بسداد الرسوم الجامعية المتبقية.',
+    'Yusuf completed his university studies with outstanding fees. Support from the Foundation helped settle the outstanding university fees.': 'أكمل يوسف دراسته الجامعية مع بقاء رسوم مستحقة، وساعده دعم المؤسسة في تسوية الرسوم الجامعية المتبقية.',
+    'Upcoming and Past Events': 'الفعاليات القادمة والسابقة',
+    'Event information and announcements from the Foundation.': 'معلومات وإعلانات الفعاليات الصادرة عن المؤسسة.',
+    'Foundation General Meeting': 'الاجتماع العام للمؤسسة',
+    'The Foundation’s General Meeting is scheduled for 20 December 2026. The meeting will provide an opportunity to review organisational matters and discuss plans and priorities.': 'من المقرر عقد الاجتماع العام للمؤسسة في 20 ديسمبر 2026، وسيتيح الاجتماع فرصة لمراجعة الشؤون التنظيمية ومناقشة الخطط والأولويات.',
+    'Time:': 'الوقت:', 'Venue:': 'المكان:', 'Agenda:': 'جدول الأعمال:',
+    'To be confirmed': 'سيتم تأكيده لاحقاً',
+    'Organisational updates, programme review and upcoming priorities': 'التحديثات التنظيمية ومراجعة البرامج والأولويات القادمة',
+    'Event information': 'معلومات الفعالية', 'Community Event Announcement': 'إعلان فعالية مجتمعية',
+    'Use this event layout for future programmes, public meetings, workshops and community activities. Add the confirmed date, venue, time, agenda and contact information when available.': 'استخدم هذا النموذج للبرامج والاجتماعات العامة وورش العمل والأنشطة المجتمعية القادمة. أضف التاريخ والمكان والوقت وجدول الأعمال ومعلومات الاتصال بعد تأكيدها.',
+    'Add event date': 'أضف تاريخ الفعالية', 'Add start and end time': 'أضف وقت البداية والنهاية',
+    'Add venue and location': 'أضف المكان والموقع', 'Add a short programme outline': 'أضف موجزاً للبرنامج',
+    'Reports, Reviews and Publications': 'التقارير والمراجعات والمنشورات',
+    'Publications documenting the Foundation’s work, activities and achievements.': 'منشورات توثق عمل المؤسسة وأنشطتها وإنجازاتها.',
+    'A publication documenting the Foundation’s journey, activities and achievements during the period 2021–2026.': 'منشور يوثق مسيرة المؤسسة وأنشطتها وإنجازاتها خلال الفترة 2021–2026.',
+    'A reusable report layout for programme summaries, project progress, key activities, results, photographs and lessons learned.': 'نموذج تقرير قابل لإعادة الاستخدام لملخصات البرامج وتقدم المشاريع والأنشطة الرئيسية والنتائج والصور والدروس المستفادة.',
+    'Reporting period:': 'الفترة المشمولة بالتقرير:', 'Publication date:': 'تاريخ النشر:',
+    'Publication file: add the approved digital edition': 'ملف المنشور: أضف النسخة الرقمية المعتمدة',
+    'Voices from Our Community': 'أصوات من مجتمعنا', 'Community Voices': 'أصوات المجتمع',
+    'A space for genuine reflections from beneficiaries, parents, teachers, community leaders and partners.': 'مساحة لعرض آراء حقيقية من المستفيدين وأولياء الأمور والمعلمين وقادة المجتمع والشركاء.',
+    'Beneficiary reflection': 'رأي أحد المستفيدين', 'School Community Voice': 'صوت المجتمع المدرسي',
+    'Community / Partner': 'المجتمع / الشريك', 'Beneficiary Voice': 'صوت المستفيد',
+    '“Add the beneficiary’s own approved words here.”': '«أضف هنا كلمات المستفيد نفسه بعد الموافقة عليها.»',
+    '“Insert a genuine reflection from a teacher or parent.”': '«أدرج هنا رأياً حقيقياً من معلم أو ولي أمر.»',
+    '“Insert a verified statement in the speaker’s own words.”': '«أدرج هنا تصريحاً موثقاً بكلمات صاحبه.»',
+    'Publication consent: confirm before publishing': 'موافقة النشر: يجب التأكد منها قبل النشر',
+    'Photograph: add with permission · Publication consent: confirm before publishing': 'الصورة: تضاف بعد الحصول على الإذن · موافقة النشر: يجب التأكد منها قبل النشر',
+    'Our Partners & Endorsements': 'شركاؤنا والتأييدات',
+    'We value collaboration and institutional support that strengthen practical, community-centred development.': 'نقدر التعاون والدعم المؤسسي الذي يعزز التنمية العملية المرتكزة على المجتمع.',
+    'Working Together': 'نعمل معاً', 'Our Partners': 'شركاؤنا',
+    'Organisations that work with or support the Foundation in advancing its charitable and development activities.': 'المؤسسات التي تعمل مع المؤسسة أو تدعمها في تعزيز أنشطتها الخيرية والتنموية.',
+    'Institutional Recognition': 'التقدير المؤسسي', 'Institutional Endorsements': 'التأييدات المؤسسية',
+    'Institutional endorsements are presented separately from programme partnerships. Original letters or certificates can be attached to each institutional profile.': 'تُعرض التأييدات المؤسسية بصورة منفصلة عن الشراكات البرامجية. ويمكن إرفاق الخطابات أو الشهادات الأصلية بكل ملف تعريفي للمؤسسة.',
+    'An institutional supporter and partner whose endorsement documentation can be presented alongside its partnership profile.': 'جهة داعمة وشريكة يمكن عرض وثائق تأييدها إلى جانب ملف الشراكة الخاص بها.',
+    'An institutional endorser of the Foundation. This profile is for the institution’s endorsement and does not imply a programme partnership unless separately confirmed.': 'جهة مؤسسية مؤيدة للمؤسسة. ويخصص هذا الملف للتأييد المؤسسي ولا يعني وجود شراكة برامجية ما لم يتم تأكيدها بصورة مستقلة.',
+    'Endorsement letter / certificate: attach the approved document · Official logo: add approved file': 'خطاب التأييد / الشهادة: أرفق الوثيقة المعتمدة · الشعار الرسمي: أضف الملف المعتمد',
+    'Community Recognition': 'التقدير المجتمعي', 'Community & Stakeholder Endorsements': 'تأييدات المجتمع وأصحاب المصلحة',
+    'The Foundation may also present endorsements from traditional authorities, public officials, community leaders and recognised individuals when their support and permission are confirmed.': 'يمكن للمؤسسة أيضاً عرض تأييدات من السلطات التقليدية والمسؤولين العموميين وقادة المجتمع والشخصيات المعروفة بعد تأكيد دعمهم والحصول على إذنهم.',
+    'Traditional Authorities': 'السلطات التقليدية', 'Members of Parliament & Public Officials': 'أعضاء البرلمان والمسؤولون العموميون',
+    'Community Leaders & Philanthropists': 'قادة المجتمع والمحسنون',
+    'Photo & Video Gallery': 'معرض الصور والفيديو',
+    'Visual records of the Foundation’s community work, programmes and projects.': 'سجل بصري لعمل المؤسسة المجتمعي وبرامجها ومشاريعها.',
+    'Our Work in Pictures': 'أعمالنا بالصور',
+    'Browse photographs from community activities, project implementation and programme events.': 'تصفح صور الأنشطة المجتمعية وتنفيذ المشاريع وفعاليات البرامج.',
+    'Videos & Field Updates': 'الفيديوهات والتحديثات الميدانية',
+    'Short videos can document project progress, community activities, interviews and programme highlights.': 'يمكن للفيديوهات القصيرة توثيق تقدم المشاريع والأنشطة المجتمعية والمقابلات وأبرز البرامج.',
+    'Community Activity Highlight': 'أبرز الأنشطة المجتمعية', 'Project Progress Update': 'تحديث حول تقدم المشروع',
+    'Add an approved video, title, activity description, location and date.': 'أضف فيديو معتمداً وعنواناً ووصفاً للنشاط والموقع والتاريخ.',
+    'Add a short video showing verified project progress or a completed project.': 'أضف فيديو قصيراً يوضح تقدم المشروع الموثق أو المشروع المكتمل.',
+    'Chairperson of the Board': 'رئيس مجلس الإدارة', 'Board Members': 'أعضاء مجلس الإدارة',
+    'Chairperson photograph': 'صورة رئيس المجلس', 'Board photograph': 'صورة أعضاء المجلس',
+    'Provides leadership to the Board and guides its governance, strategic oversight and accountability responsibilities. Add the approved name, biography and photograph.': 'يقود مجلس الإدارة ويوجه مسؤولياته في الحوكمة والإشراف الاستراتيجي والمساءلة. أضف الاسم والسيرة الذاتية والصورة المعتمدة.',
+    'Board members contribute oversight, guidance and responsible stewardship. Add each approved member’s name, role, short biography and photograph.': 'يساهم أعضاء المجلس في الإشراف والتوجيه والإدارة المسؤولة. أضف اسم كل عضو ودوره وسيرته المختصرة وصورته المعتمدة.',
+    'Portrait photograph': 'صورة شخصية',
+    'Date:': 'التاريخ:', 'Name and role:': 'الاسم والدور:', 'Name and position:': 'الاسم والمنصب:',
+    'Community:': 'المجتمع:', 'Organisation:': 'المؤسسة:',
+    'Student Support Programme': 'برنامج دعم الطلاب',
+    'Education & Community Well-being': 'التعليم ورفاه المجتمع'
+  });
+  Object.assign(translations, {
+    'Qur’an Distribution': 'توزيع القرآن الكريم',
+    'More than 100 copies of the Qur’an were distributed to communities in Kalpohini and Zinindo.': 'تم توزيع أكثر من 100 نسخة من القرآن الكريم على مجتمعي كالبوهيني وزينيندو.',
+    'Community Da’wah & Education': 'الدعوة والتعليم المجتمعي',
+    'Support for Qur’an Teachers': 'دعم معلمي القرآن الكريم',
+    'The Foundation has supported the salaries of five Qur’an teachers and provided stipends for five muballighin.': 'دعمت المؤسسة رواتب خمسة من معلمي القرآن الكريم وقدمت مخصصات لخمسة من المبلغين.',
+    'Religious Education': 'التعليم الديني',
+    'Student Support Programme': 'برنامج دعم الطلاب',
+    'The Foundation supports learners through educational assistance, including free scholarship and student-loan support where applicable. Individual support stories are shared in News & Activities.': 'تدعم المؤسسة المتعلمين من خلال المساعدة التعليمية، بما في ذلك المنح المجانية ودعم القروض الطلابية بحسب الحالة. وتُعرض قصص الدعم الفردية في قسم الأخبار والأنشطة.',
+    'Student Support': 'دعم الطلاب',
+    'Learning Materials': 'المواد التعليمية',
+    'More than 100 learning materials have been provided to support access to educational resources.': 'تم توفير أكثر من 100 مادة تعليمية لدعم الوصول إلى الموارد التعليمية.',
+    'Learning Resources': 'الموارد التعليمية',
+    'Breast Cancer Awareness': 'التوعية بسرطان الثدي',
+    'The Foundation conducted a breast cancer awareness activity with girls at Itiriya Islamic School in Kalpohini.': 'نفذت المؤسسة نشاطاً للتوعية بسرطان الثدي مع طالبات مدرسة العترة الإسلامية في كالبوهيني.',
+    'Health Awareness': 'التوعية الصحية',
+    'Community Health Education': 'التثقيف الصحي المجتمعي',
+    'Health education and awareness activities encourage informed choices, prevention and timely access to appropriate care.': 'تشجع أنشطة التثقيف والتوعية الصحية على اتخاذ قرارات واعية والوقاية والوصول في الوقت المناسب إلى الرعاية المناسبة.',
+    'Community Well-being': 'رفاه المجتمع',
+    'Food Basket Support': 'دعم السلال الغذائية',
+    'More than 500 food baskets have been distributed since 2024 to support households in need.': 'تم توزيع أكثر من 500 سلة غذائية منذ عام 2024 لدعم الأسر المحتاجة.',
+    'Food Assistance': 'المساعدات الغذائية',
+    'Ramadan Iftar and Udhiya': 'إفطار رمضان والأضاحي',
+    'Seasonal support has included more than 200 Iftar since 2024 and five Udhiya animals in 2023, supporting over 100 families.': 'شمل الدعم الموسمي أكثر من 200 وجبة إفطار منذ عام 2024 وخمسة أضاحٍ في عام 2023 دعمت أكثر من 100 أسرة.',
+    'Seasonal Assistance': 'المساعدات الموسمية',
+    'Community Clean Water': 'المياه النظيفة للمجتمع',
+    'Two wells at Kalpohini and Yapala have supported access to water for more than 2,000 people.': 'ساهم بئران في كالبوهيني ويابالا في تحسين الوصول إلى المياه لأكثر من 2000 شخص.',
+    'Water Infrastructure': 'البنية التحتية للمياه',
+    'Dignified Homes Project': 'مشروع المساكن الكريمة',
+    'An initiative focused on dignified accommodation and practical housing solutions in Northern Ghana.': 'مبادرة تركز على توفير سكن كريم وحلول إسكانية عملية في شمال غانا.',
+    'Community Infrastructure': 'البنية التحتية المجتمعية',
+    'Orphan Food Support': 'الدعم الغذائي للأيتام',
+    'The Foundation provides food support to orphans and vulnerable households, with attention to dignity and household needs.': 'تقدم المؤسسة الدعم الغذائي للأيتام والأسر الهشة مع مراعاة الكرامة واحتياجات الأسرة.',
+    'Orphan Care': 'رعاية الأيتام',
+    'Household Assistance': 'مساعدة الأسر',
+    'Social welfare activities respond to identified needs among vulnerable households, including orphans, widows and single parents.': 'تستجيب أنشطة الرعاية الاجتماعية للاحتياجات المحددة لدى الأسر الهشة، بما في ذلك الأيتام والأرامل والوالدون المنفردون.',
+    'Social Welfare': 'الرعاية الاجتماعية',
+    'Fadak Farm Centre': 'مركز مزرعة فدك',
+    'Fadak Farm supports more than 50 employment opportunities and contributes to agricultural livelihood development.': 'تدعم مزرعة فدك أكثر من 50 فرصة عمل وتسهم في تنمية سبل العيش الزراعية.',
+    'Agriculture & Livelihoods': 'الزراعة وسبل العيش',
+    'Water & Sanitation': 'المياه والصرف الصحي'
+  });
+  Object.assign(translations, {
+    heroTitle: 'نحوّل الحياة بالإيمان والرحمة والتنمية المستدامة',
+    'Transforming Lives Through Faith, Compassion, and Sustainable Development': 'نحوّل الحياة بالإيمان والرحمة والتنمية المستدامة',
+    'Programme Activities & Related Projects': 'أنشطة البرامج والمشاريع ذات الصلة'
+  });
+  Object.assign(translations, {
+    'Communication & Community Engagement': 'التواصل والمشاركة المجتمعية',
+    'The Foundation uses community engagement and communication to share programme information, coordinate activities and stay connected with communities and stakeholders.': 'تستخدم المؤسسة التواصل والمشاركة المجتمعية لمشاركة معلومات البرامج وتنسيق الأنشطة وتعزيز التواصل مع المجتمعات وأصحاب المصلحة.',
+    'Community Engagement': 'المشاركة المجتمعية',
+    'Qurbani / Udhiya Support': 'دعم القرباني والأضاحي',
+    'In 2023, five Udhiya animals supported more than 100 families as part of the Foundation’s seasonal assistance.': 'في عام 2023، دعمت خمسة أضاحٍ أكثر من 100 أسرة ضمن المساعدات الموسمية للمؤسسة.',
+    'Fatima faced difficulties meeting school-related costs. Through the Foundation’s Student Support Programme, she received support that helped her continue her education and complete her studies.': 'واجهت فاطمة صعوبات في تغطية تكاليف الدراسة. ومن خلال برنامج دعم الطلاب التابع للمؤسسة، تلقت دعماً ساعدها على مواصلة تعليمها وإكمال دراستها.',
+    'After completing university, Brother Hanan had outstanding fees to settle. The Foundation paid the outstanding university fees, helping resolve the barrier to completion.': 'بعد إكمال الجامعة، كانت على الأخ حنان رسوم مستحقة. وقد سددت المؤسسة الرسوم الجامعية المتبقية، مما ساعد على إزالة هذه العقبة.',
+    'Yusuf Al-Hassan completed his university studies with outstanding fees. The Foundation supported him by settling the outstanding university fees.': 'أكمل يوسف الحسن دراسته الجامعية مع بقاء رسوم مستحقة، وقد دعمته المؤسسة بتسوية الرسوم الجامعية المتبقية.'
+  });
+  Object.assign(translations, {
+    executiveManagement: 'الإدارة التنفيذية',
+    executiveManagementDesc: 'بقيادة المدير التنفيذي Abdul Mukti Sualihu؛ وتتولى الإدارة العامة والتنفيذ',
+    programmeCoordinator: 'منسق البرامج',
+    programmeCoordinatorDesc: 'تنسيق مجالات برامج المؤسسة',
+    financeAdministration: 'المالية والإدارة',
+    financeAdministrationDesc: 'الإدارة والسجلات والإدارة المالية والاتصالات'
+  });
+  Object.assign(translations, {
+    'Provides leadership to the Board and guides its governance, strategic oversight and accountability responsibilities. Add the approved name and biography.': 'يقود مجلس الإدارة ويوجه مسؤولياته في الحوكمة والإشراف الاستراتيجي والمساءلة. أضف الاسم والسيرة الذاتية المعتمدين.',
+    'Board members contribute oversight, guidance and responsible stewardship. Add each approved member’s name, role and short biography.': 'يساهم أعضاء المجلس في الإشراف والتوجيه والإدارة المسؤولة. أضف اسم كل عضو ودوره وسيرته الذاتية المختصرة بعد اعتمادها.',
+    'Chairperson photograph': 'صورة رئيس المجلس', 'Board member photograph': 'صورة عضو مجلس الإدارة'
+  });
+  Object.assign(translations, {
+    'Breast Cancer Awareness Activity at Itiriya Islamic School': 'نشاط التوعية بسرطان الثدي في مدرسة العترة الإسلامية',
+    'An awareness activity with girls at Itiriya Islamic School, Kalpohini, Tamale.': 'نشاط توعوي مع طالبات مدرسة العترة الإسلامية في كالبوهيني، تامالي.',
+    'Promoting health awareness': 'تعزيز الوعي الصحي',
+    'The activity focused on encouraging awareness of breast health and creating space for informed discussion. It forms part of the Foundation’s commitment to community well-being and practical health education.': 'ركز النشاط على تشجيع الوعي بصحة الثدي وإتاحة المجال للنقاش المستنير. ويأتي ذلك ضمن التزام المؤسسة برفاه المجتمع والتثقيف الصحي العملي.',
+    'Through its Healthcare & Community Well-being programme, the Foundation supports awareness initiatives that encourage informed choices, prevention and appropriate care-seeking.': 'من خلال برنامج الرعاية الصحية ورفاه المجتمع، تدعم المؤسسة مبادرات التوعية التي تشجع على اتخاذ قرارات واعية والوقاية وطلب الرعاية المناسبة.',
+    'Community-centred work': 'عمل يرتكز على المجتمع',
+    'The Foundation works with communities in Tamale and across Northern Ghana. Its humanitarian and development activities are guided by compassion, dignity and service, and support people without discrimination on the basis of religion.': 'تعمل المؤسسة مع المجتمعات في تامالي ومختلف مناطق شمال غانا. وتسترشد أنشطتها الإنسانية والتنموية بالرحمة والكرامة والخدمة، وتدعم الناس دون تمييز على أساس الدين.',
+    'Related Programme': 'البرنامج ذو الصلة',
+    'Connect with the Foundation': 'تواصل مع المؤسسة',
+    'For more information about the Foundation’s community activities, please contact the team.': 'لمزيد من المعلومات حول الأنشطة المجتمعية للمؤسسة، يرجى التواصل مع الفريق.',
+    'Read story →': 'اقرأ القصة ←'
+  });
+  Object.assign(translations, {
+    'A beneficiary’s personal reflection on the support received and its value in everyday life.': 'رأي شخصي لأحد المستفيدين حول الدعم الذي تلقاه وأثره في حياته اليومية.',
+    'A teacher’s or parent’s perspective on education, learning and school support.': 'وجهة نظر معلم أو ولي أمر حول التعليم والتعلم والدعم المدرسي.',
+    'A community leader’s or partner’s perspective on local collaboration and community development.': 'وجهة نظر قائد مجتمعي أو شريك حول التعاون المحلي وتنمية المجتمع.',
+    'Institutional endorsement profile': 'ملف التأييد المؤسسي',
+    'Profile: name and title · Community or institution · Endorsement statement': 'الملف التعريفي: الاسم والصفة · المجتمع أو المؤسسة · بيان التأييد',
+    'The Foundation values the support of institutions, traditional authorities, public officials, community leaders and recognised individuals.': 'تقدر المؤسسة دعم المؤسسات والسلطات التقليدية والمسؤولين العموميين وقادة المجتمع والشخصيات المعروفة.',
+    'For current project information, budgets and giving enquiries, please contact the Foundation.': 'للحصول على معلومات المشاريع والميزانيات وطرق المساهمة الحالية، يرجى التواصل مع المؤسسة.',
+    'Report title: Programme & Activities Report': 'عنوان التقرير: تقرير البرامج والأنشطة',
+    'Reporting period: Annual or project period': 'الفترة المشمولة بالتقرير: فترة سنوية أو فترة المشروع',
+    'Publication date: Publication date': 'تاريخ النشر: تاريخ الإصدار',
+    'PDF: Digital report': 'ملف PDF: التقرير الرقمي',
+    'Document: Digital edition': 'الوثيقة: النسخة الرقمية',
+    'Language: Publication edition': 'اللغة: لغة المنشور',
+    'View Institutional Endorsements →': 'عرض التأييدات المؤسسية ←'
+  });
+  Object.assign(translations, {
+    'Ramadan Iftar Support': 'دعم إفطار رمضان',
+    'More than 200 Iftar have been supported since 2024 as part of the Foundation’s seasonal assistance.': 'تم دعم أكثر من 200 وجبة إفطار منذ عام 2024 ضمن المساعدات الموسمية للمؤسسة.',
+    'Qurbani / Udhiya Support': 'دعم القرباني والأضاحي',
+    'In 2023, five Udhiya animals supported more than 100 families as part of the Foundation’s seasonal assistance.': 'في عام 2023، دعمت خمسة أضاحٍ أكثر من 100 أسرة ضمن المساعدات الموسمية للمؤسسة.'
+  });
+  Object.assign(translations, {
+    'Endorsement letter / certificate · Official institutional logo': 'خطاب التأييد / الشهادة · الشعار الرسمي للمؤسسة',
+    'Name and title · Community / institution · Endorsement statement · Photograph / logo · Letter / certificate': 'الاسم والصفة · المجتمع / المؤسسة · بيان التأييد · الصورة / الشعار · الخطاب / الشهادة',
+    'Name · Community · Photograph · Publication permission · Verification status': 'الاسم · المجتمع · الصورة · إذن النشر · حالة التحقق',
+    'Name and role · School / community · Photograph · Publication permission': 'الاسم والدور · المدرسة / المجتمع · الصورة · إذن النشر',
+    'Name and position · Organisation · Photograph · Permission / verification': 'الاسم والمنصب · المؤسسة · الصورة · الإذن / التحقق',
+    'Registration certificate': 'شهادة التسجيل', 'NPO Secretariat licence': 'ترخيص أمانة المنظمات غير الربحية'
+  });
   const storageKey = 'kf-language';
   const originalText = new WeakMap();
   const originalAttrs = new WeakMap();

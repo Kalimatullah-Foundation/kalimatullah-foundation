@@ -1,0 +1,48 @@
+KALIMATULLAH FOUNDATION WEBSITE — CONTENT REPLACEMENT GUIDE
+
+SOURCE PACKAGE
+This package is based on kalimatullah-foundation-final-build-updated.zip (4 December 2026).
+The website is a static GitHub Pages site. There is no admin dashboard or database in this build. The organisational chart is Board of Directors → Executive Management → Programme Coordinator, Finance & Administration, Field Operations and Volunteer Network.
+
+IMPORTANT WORKFLOW
+The website can remain live. Before the Foundation publicly promotes the link, the team should replace the illustrative images and editable sample entries with approved photographs, verified details and documents. This guide is internal and is not displayed on the public website.
+
+IMAGE REPLACEMENT
+1. Keep the existing image filenames and paths unless all references are updated.
+2. Replace assets/images/ghana-community.png with an approved Foundation photograph of the same filename to update many current image slots at once.
+3. For distinct project/news/gallery photos, add files under assets/images/ and update the relevant img src in the corresponding HTML page.
+4. Keep alt text descriptive and accurate. Do not identify people or claim a project/location unless confirmed.
+5. Keep logo-en.png and logo-ar.png unchanged unless replacing them with approved final logo files.
+
+PAGE CONTENT
+- index.html: homepage headline, programme cards, featured projects and homepage highlights.
+- about.html, vision-mission-values.html, objectives.html: Foundation profile and strategic content.
+- team-governance.html: board chairperson, board members, Executive Director, executive team and programme coordinators. Replace portrait placeholders with approved photos; update names, titles and biographies only after confirmation.
+- programmes/: seven programme-area pages.
+- projects.html and projects/: project catalogue and five project detail pages.
+- news.html: six working category filters. Replace story text, photos and event details; retain the data-news-filter and data-news-group attributes for the filter behavior.
+- reports.html: achievement publication and reusable report entries. Add approved PDF files under a new documents folder and link to them.
+- gallery.html: replace each illustrative photograph/video slot with approved media, title, date, location and caption.
+- partners.html: keep partner relationships distinct from institutional endorsements and community/stakeholder endorsements. Add logos, letters, names and quotes only when supplied and approved.
+- get-involved.html, ways-to-give.html, contact.html: review contact and participation information before public promotion.
+
+NEWS FILTERS
+Do not remove the data-news-filter attributes from the six category buttons or the matching data-news-group attributes from the six content sections. The JavaScript in assets/js/site.js uses these values to show the selected category.
+
+NAVIGATION
+The same complete navigation is repeated in every page. If a new page is added, add its link to both #siteNav and #quickMenu in each page, or update the shared navigation consistently across all HTML files. Keep relative site paths under /kalimatullah-foundation/ for GitHub Pages.
+
+FACT CHECKS BEFORE PROMOTION
+- Foundation name: Kalimatullah Foundation. “For Charity and Development” is the tagline.
+- Founded 2010; formally registered 2022.
+- Two wells at Kalpohini and Yapala support 2,000+ people.
+- 100+ Qur’ans distributed to Kalpohini and Zinindo.
+- 500+ food baskets since 2024.
+- 200+ Iftar since 2024; five Udhiya animals in 2023 supported 100+ families.
+- Unity & Peace Campaign 2024 reached 500+ youth.
+- Fadak Farm supports 50+ employment opportunities.
+- Do not add unsupported dates, beneficiary details, quotes, partners, endorsements, logos, financial figures or impact claims.
+- Confirm consent before publishing identifiable beneficiary stories, photographs or testimonial statements.
+
+DEPLOYMENT
+Upload the contents of the kalimatullah-foundation-main folder to the root of the GitHub Pages repository (not the enclosing folder). Preserve the assets, programmes and projects directories. Check the live site on desktop and mobile after pushing changes.
